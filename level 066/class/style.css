@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Commissioner:wght@100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Lexend+Deca:wght@100..900&family=Life+Savers:wght@400;700;800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Spinnaker&family=Tangerine:wght@400;700&display=swap');
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ececec;
+}
+
+
+#parent {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 200px 200px 200px 180px;
+    grid-template-rows: 250px 90px 100px 180px;
+    
+}
+
+
+img {
+    width: 100px;
+}
+
+
+#box1 {
+    background-color: #7550DC ;
+    width: 400px;
+    height: 230px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+
+
+#box2 {
+    background-color: #ffffff ;
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+
+
+#box3 {
+    background-color:#FFCD6A  ;
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+
+#box4 {
+    background-color:#DAD1FB ;
+    width: 180px;
+    height: 450px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
+
+
+#box5 {
+    background-color: #7550DC ;
+    width: 400px;
+    height: 180px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+
+
+#box6 {
+    background-color: #ffffff ;
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-evenly;
+
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+
+#box7 {
+    background-color:#FCECD0 ;
+    width: 180px;
+    height: 300px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+
+
+#box8 {
+    background-color:#FFCD6A ;
+    width: 180px;
+    height: 300px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+
+#p1 {
+    color: white;
+    font-family: "DM Sans";
+    font-size: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-top: 0px;
+    text-align: center;
+    font-weight: 400;
+    
+}
+
+#stars {
+    width: 120px;
+    padding-top: 13px;
+    
+}
+
+
+#p2 {
+    color: #DAD1FB;
+    font-family: "DM Sans";
+    font-weight: 400;
+    font-size: 13px;
+    
+}
+
+
+#p3 {
+    color: black;
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 22px;
+    margin: 10px;
+    padding-top: 15px;
+
+}
+
+
+#socs {
+    width: 170px;
+}
+
+
+#p4 {
+    color: black;
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 22px;
+    margin: 10px;
+    padding-top: 11px;
+}
+
+
+#calendar {
+    width: 140px;
+    height: 60px;
+    padding-bottom: 0px;
+}
+
+
+#p5 {
+    color: black;
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 22px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+#post {
+    width: 160px;
+    height: 200px;
+    align-self: flex-end;
+}
+
+#p6 {
+    color: black;
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 15px;
+    margin: 20px;
+}
+
+#p7 {
+    color: rgb(255, 255, 255);
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 25px;
+    text-align: left;
+    margin: 20px;
+}
+
+#flwrs {
+    width: 150px;
+    padding-left: 20px;
+}
+
+
+#p8 {
+    color: black;
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 45px;
+    line-height: 15px;
+    padding-right: 30px;
+    padding-top: 20px;
+}
+
+#p9 {
+    color: rgb(0, 0, 0);
+    font-family: "DM Sans";
+    font-weight: 500;
+    font-size: 12px;  
+    padding-top: 15px
+    
+}
+
+#pfps{
+    width: 120px;
+    padding-top: 30px;
+}
+
+
+/*i give up, im hungry and my eyes are burning and i already have done this frontend mentor before, ik what to do, just tired.*/
+

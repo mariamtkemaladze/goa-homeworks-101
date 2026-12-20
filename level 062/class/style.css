@@ -1,0 +1,197 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Lexend+Deca:wght@100..900&family=Life+Savers:wght@400;700;800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Spinnaker&family=Tangerine:wght@400;700&display=swap');
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:aliceblue
+    
+}
+
+
+#parent {
+    display: flex;
+    flex-direction: row;
+}
+
+
+#img {
+    width: 360px;
+    height:320px;
+    border-radius: 12px 0px 0px 12px;
+}
+
+
+#box {
+    width: 500px;
+    height:320px;
+    background-color: white;
+    border-radius: 0px 12px 12px 0px;
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+
+}
+
+
+#box2 {
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    justify-content: space-between;
+}
+
+
+#box3 {
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+#pfp {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+#icon {
+    width: 20px;
+    height: 20px;
+    padding-left: 2px;
+    padding-bottom: 2px;
+    
+    
+}
+
+#iconbg {
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    
+}
+
+
+#title {
+    font-family: "Lexend Deca";
+    font-weight:400;
+    font-size:25px;
+    line-height: 32px;
+    color:rgb(55, 55, 80);
+
+
+}
+
+
+#text {
+    font-family: "Lexend Deca";
+    color: rgb(92, 92, 116);
+    font-size: 15px;
+    padding-top:15px;
+    line-height: 25px;
+}
+
+
+#user {
+    font-family: "Lexend Deca";
+    font-size: 16px;
+    padding-left: 20px;
+    color: rgb(55, 55, 80);
+}
+
+
+#date {
+    font-family: "Lexend Deca";
+    font-size: 16px;
+    padding-left: 20px;
+    color:rgb(182, 182, 182);
+    font-weight: 300;
+}
+
+#box4 {
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+@media (max-width:400px) {
+    #parent {
+        flex-direction: column;
+        
+
+    }
+
+    #img {
+        width: 340px;
+        height: 250px;
+        border-radius: 12px 12px 0px 0px;
+    }
+
+    #box {
+        width: 340px;
+        height: 330px;
+        border-radius: 0px 0px 12px 12px;
+    }
+
+    #title {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    #text {
+        font-size: 13px;
+        line-height: 20px;
+        
+    }
+
+    #pfp {
+        width: 40px;
+        height: 40px;
+        
+    }
+
+    #icon {
+        width: 15px;
+        height: 15px;
+        
+    }
+
+    #iconbg {
+        width: 30px;
+        height: 30px;
+    }
+
+    #user {
+        font-size: 12px;
+    }
+
+    #date {
+        font-size: 12px;
+        padding-top: 4px
+    }
+
+    #box3 {
+        padding-top: 2px;
+    }
+
+    #box2 {
+        padding-top: 32px
+    }
+}
